@@ -50,8 +50,8 @@ in
                 user = "yeldir";
                 identityFile = "~/.ssh/hleutloff-rsa";
               };
-              "nuc" = {
-                hostname = "nuc";
+              "pistachio" = {
+                hostname = "pistachio";
                 user = "yeldir";
                 identityFile = "~/.ssh/hleutloff";
               };

@@ -5,7 +5,7 @@ keys:
       - &host-hackstack age17gnzwn8mgxqng422fus8n7er8tgaetaczqqwwvca5ddmmue5gccq007cvp
       - &host-recreate age12yf69pp0f9pj47fzlhfwp0zcg34v6kdhew2n3f5sf2czpjnen9uqs8q5lf
       - &host-rekorder age1hwjnjs8u74sr6pakc2txcnpsdrlkdrn9guputuknfdhxh3vgw4nsn736mg
-      - &host-nuc age1mpc335qwa77nvytvf4zm8xs6da4ej49gykpfma9nrkzlwcu2qdrshlts39
+      - &host-pistachio age1mpc335qwa77nvytvf4zm8xs6da4ej49gykpfma9nrkzlwcu2qdrshlts39
   - users:
       - &user-yeldir age1lk02y47avhuawmsrg9ear7znpcnn6s035kg54nfzmzr8eevhqcgs0f63j4
 creation_rules:
@@ -21,7 +21,7 @@ creation_rules:
           - *host-hackstack
           - *host-recreate
           - *host-rekorder
-          - *host-nuc
+          - *host-pistachio
   - path_regex: hosts/linux/recreate/secrets\.yaml$
     key_groups:
       - age:
