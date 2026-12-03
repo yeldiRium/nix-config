@@ -23,6 +23,8 @@ in
       ssh = {
         enable = true;
         enableDefaultConfig = false;
+        # TODO[26.11]: there is a new option `hosts` that allow structured de-
+        # claration of hosts instead of using `settings`.
         settings = {
           "github.com" = {
             user = "git";

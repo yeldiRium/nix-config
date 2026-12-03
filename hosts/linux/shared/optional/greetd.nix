@@ -34,6 +34,7 @@ in
     createHome = true;
   };
 
+  # TODO[26.11]: has been renamed in 26.11 to services.displayManager.regreet
   programs.regreet = {
     inherit (yeldirCfg.gtk) iconTheme theme;
 
