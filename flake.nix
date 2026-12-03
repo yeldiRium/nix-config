@@ -28,10 +28,10 @@
     };
 
     hyprland = {
-      url = "github:hyprwm/Hyprland?submodules=1&ref=v0.56.1";
+      url = "github:hyprwm/Hyprland/v0.56.1";
     };
     hy3 = {
-      url = "github:outfoxxed/hy3?ref=hl0.56.0.1";
+      url = "github:outfoxxed/hy3/hl0.56.0.1";
       inputs.hyprland.follows = "hyprland";
     };
     isd = {
@@ -39,7 +39,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     tagstudio = {
-      url = "github:TagStudioDev/TagStudio?ref=v9.6.4";
+      url = "github:TagStudioDev/TagStudio/v9.6.4";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
