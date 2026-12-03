@@ -15,7 +15,7 @@ in
 
   config = lib.mkIf (desktopCfg.enable && cfg.enable) {
     home.packages = with pkgs; [
-      pinned-citrix.citrix_workspace
+      unstable.citrix-workspace
     ];
 
     # home.persistence = {
