@@ -20,7 +20,7 @@ in
       extraConfig = ''
         Host datengrab
           User yeldir
-          IdentityFile ${config.users.users.yeldir.home}/.ssh/hleutloff02
+          IdentityFile ${config.users.users.yeldir.home}/.ssh/hleutloff
       '';
       knownHosts = {
         datengrab = {

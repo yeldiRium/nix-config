@@ -126,7 +126,7 @@ else
 
 	printf "Enter password:\n"
 	read -rs password
-	echo "${password}" | ssh -T -i ~/.ssh/hleutloff02 "root@${_arg_hostname}-initrd" >/dev/null
+	echo "${password}" | ssh -T -i ~/.ssh/hleutloff "root@${_arg_hostname}-initrd" >/dev/null
 
 	printf "\n"
 	printf "Waiting for %s to be reachable." "${_arg_hostname}"
