@@ -28,11 +28,11 @@ in
         settings = {
           "github.com" = {
             user = "git";
-            identityFile = "~/.ssh/hleutloff-ed25519";
+            identityFile = "~/.ssh/hleutloff-rsa";
           };
           "git.staubwolke.org" = {
             user = "git";
-            identityFile = "~/.ssh/hleutloff-ed25519";
+            identityFile = "~/.ssh/hleutloff-rsa";
             port = 30022;
           };
         }
@@ -48,7 +48,7 @@ in
               "heck" = {
                 hostname = "yeldirium.de";
                 user = "yeldir";
-                identityFile = "~/.ssh/hleutloff-ed25519";
+                identityFile = "~/.ssh/hleutloff-rsa";
               };
               "nuc" = {
                 hostname = "nuc";
