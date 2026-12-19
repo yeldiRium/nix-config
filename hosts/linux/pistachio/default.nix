@@ -31,6 +31,9 @@
       };
       gitops = {
         enable = true;
+        openFirewallForInterfaces = [
+          "br-2f02bae21dfb"
+        ];
       };
 
       disks = {
