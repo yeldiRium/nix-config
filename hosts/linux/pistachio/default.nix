@@ -51,6 +51,10 @@
           };
         };
       };
+
+      mounts = {
+        datengrab.enable = true;
+      };
     };
 
     docker = {
