@@ -24,8 +24,6 @@
     ../shared/optional/printing.nix
     ../shared/optional/upower.nix
 
-    ../shared/optional/mounts/datengrab.nix
-
     ../shared/users/yeldir
   ];
 
@@ -78,16 +76,16 @@
       sops.enable = true;
       tailscale.enable = true;
       quiet-boot.enable = true;
+
+      mounts = {
+        datengrab.enable = true;
+      };
     };
 
     docker = {
       enable = true;
       enablePersistence = true;
       pruneImages = true;
-    };
-
-    mounts = {
-      datengrab.enable = true;
     };
   };
 

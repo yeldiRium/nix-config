@@ -2,6 +2,7 @@
   imports = [
     ./disko
     ./impermanence
+    ./mounts
     ./zfs
 
     ./backup.nix
