@@ -27,6 +27,11 @@ creation_rules:
       - age:
           - *admin
           - *host-recreate
+  - path_regex: hosts/linux/pistachio/secrets\.yaml$
+    key_groups:
+      - age:
+          - *admin
+          - *host-pistachio
   - path_regex: home/yeldir/secrets\.yaml$
     key_groups:
       - age:
