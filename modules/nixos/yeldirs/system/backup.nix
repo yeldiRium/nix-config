@@ -10,6 +10,11 @@ in
 {
   options = {
     yeldirs.system.backup = {
+      # When adding a new host, first declare the repository in datengrab's host config.
+      # Then initialize the repo by running
+      # > borgmatic repo-create --repository ssh://borg@backup/storage/borg/<hostname> --encryption repokey
+      # Afterwards follow the instructions for exporting the repo key.
+
       enable = lib.mkEnableOption "backups";
       sshKeyPath = lib.mkOption {
         type = lib.types.path;
