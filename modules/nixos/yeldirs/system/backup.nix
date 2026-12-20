@@ -14,6 +14,7 @@ in
       sshKeyPath = lib.mkOption {
         type = lib.types.path;
         example = "/home/yeldir/.ssh/hleutloff";
+        description = "SSH key to use for accessing the repo. You need to create a new one for each repository";
       };
       patterns = lib.mkOption {
         type = lib.types.lines;
