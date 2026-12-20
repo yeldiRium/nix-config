@@ -61,7 +61,7 @@
         patterns = ''
           - "R /persist"
           - "+ persist/system/var/lib/docker/volumes"
-          - "! persist/system/var/lib/docker"
+          - "- persist/system/var/lib/docker"
           - "! persist/system/var/lib/systemd/coredump"
           - "- **/.devenv/**"
           - "- **/.devenv.*/**"
