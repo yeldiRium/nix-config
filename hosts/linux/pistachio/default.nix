@@ -55,6 +55,21 @@
         };
       };
 
+      backup = {
+        enable = true;
+        sshKeyPath = "/home/yeldir/.ssh/hleutloff";
+        patterns = ''
+          - "R /persist"
+          - "+ persist/system/var/lib/docker/volumes"
+          - "! persist/system/var/lib/docker"
+          - "! persist/system/var/lib/systemd/coredump"
+          - "- **/.devenv/**"
+          - "- **/.devenv.*/**"
+          - "+ persist/home/**"
+          - "+ persist/system/**"
+        '';
+      };
+
       mounts = {
         datengrab.enable = true;
       };
