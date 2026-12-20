@@ -59,6 +59,8 @@
           - "! persist/system/var/lib/systemd/coredump"
           - "! persist/home/yeldir/.local/share/bottles"
           - "! persist/home/yeldir/.local/share/Steam"
+          - "! persist/home/yeldir/.ollama"
+          - "! persist/home/yeldir/go"
           - "! persist/home/yeldir/Games"
           - "! persist/home/yeldir/querbeet/stuff/temp"
           - "! persist/home/yeldir/querbeet/workspace/private/qmk_firmware"
