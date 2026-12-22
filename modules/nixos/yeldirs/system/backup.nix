@@ -52,6 +52,7 @@ in
     services.borgmatic = {
       enable = true;
     };
+    systemd.timers.borgmatic.enable = false;
 
     environment = {
       shellAliases = {
