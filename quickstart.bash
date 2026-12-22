@@ -23,6 +23,12 @@ read -r hostname
 printf "Where is your age key?\n"
 read -r ageKeyFile
 
+remote_unlock="no"
+read -p "Do you need remote unlock? (yes/no) " -r
+if [[ "${REPLY}" == "yes" ]]; then
+  remote_unlock="yes"
+fi
+
 # 1. Create encryption key
 printf "Creating encryption key file...\n"
 sudo mkdir -p /persist/luks
@@ -45,11 +51,13 @@ sudo chown -R 1000:100 /mnt/persist/home/yeldir
 sudo mv ~/nix-config /mnt/persist/home/yeldir/querbeet/workspace/
 cd /mnt/persist/home/yeldir/querbeet/workspace/nix-config
 
-# 4. Create hostkey for initrd
-printf "Creating hostkey for initrd...\n"
-sudo mkdir -p /mnt/etc/ssh
-sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/ssh/initrd
-sudo chmod 600 /mnt/etc/ssh/initrd
+# 4. (Optional) Create hostkey for initrd
+if [[ "${remote_unlock}" == "yes" ]]; then
+  printf "Creating hostkey for initrd...\n"
+  sudo mkdir -p /mnt/etc/ssh
+  sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/ssh/initrd
+  sudo chmod 600 /mnt/etc/ssh/initrd
+fi
 
 # 5. Put age key in /mnt/persist/sops/age/keys.txt
 printf "Bringing age key in position...\n"

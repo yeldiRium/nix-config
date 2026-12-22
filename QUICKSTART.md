@@ -18,7 +18,7 @@ Then run the script.
 3.2. `sudo chown -R 1000:100 /mnt/persist/home/yeldir`
 3.3. `sudo mv ~/nix-config /mnt/persist/home/yeldir/querbeet/workspace/`
 3.4. `cd /mnt/persist/home/yeldir/querbeet/workspace/nix-config`
-4. Create hostkey for initrd
+4. (Optional) Create hostkey for initrd
 4.1. `sudo mkdir -p /mnt/etc/ssh`
 4.2. `sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/ssh/initrd`
 4.3. `sudo chmod 600 /mnt/etc/ssh/initrd`
@@ -29,7 +29,7 @@ Then run the script.
 6. Move disk encryption key
 6.1. `sudo mkdir -p /mnt/persist/luks`
 6.2. `sudo cp /persist/luks/secret.key /mnt/persist/luks/secret.key`
-7. Check if ethernet kernel module is correct (`lspci -v | grep -iA8 'network\|ethernet'`)
-7.1. Optional: Set the correct kernel modules in the hostconfig
+7. (Optional) Check if ethernet kernel module is correct (`lspci -v | grep -iA8 'network\|ethernet'`)
+7.1. Set the correct kernel modules in the hostconfig
 8. Install nixos using `sudo nixos-install --flake .#<hostname>`
 9. Unlock luks containers manually, delete initrd key, generate new one at /etc/ssh/initrd, as described in 4.
