@@ -25,6 +25,9 @@ in
     services.tailscale = {
       enable = true;
       package = pkgs.unstable.tailscale;
+      extraDaemonFlags = [
+        "--no-logs-no-support"
+      ];
     };
 
     environment.persistence = {
