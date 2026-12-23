@@ -44,6 +44,7 @@
       };
 
       ops = {
+        bitwarden.enable = true;
         docker.enable = true;
         fluxcd.enable = true;
         hetzner.enable = true;

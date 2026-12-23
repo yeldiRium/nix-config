@@ -1,6 +1,7 @@
 {
   imports = [
     ./aws.nix
+    ./bitwarden.nix
     ./colima.nix
     ./crossplane.nix
     ./cryptography.nix
